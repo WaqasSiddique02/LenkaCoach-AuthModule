@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: #000000; /* Solid black background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--font-geist-sans), sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+.gradient-accent-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 16rem;
+  height: 16rem;
+  background: linear-gradient(to bottom right, rgba(59, 130, 246, 0.2), rgba(139, 92, 246, 0.1), transparent);
+  border-radius: 50%;
+  filter: blur(3rem);
+}
+
+.gradient-accent-bottom {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 16rem;
+  height: 16rem;
+  background: linear-gradient(to top left, rgba(139, 92, 246, 0.2), rgba(59, 130, 246, 0.1), transparent);
+  border-radius: 50%;
+  filter: blur(3rem);
+}
+
+.login-container {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 2rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  color: white;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.logo-container {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.logo-container h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.05em;
+}
+
+.form-content {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.form-content h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.form-content p {
+  color: #b0b0b0;
+  font-size: 0.9rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #333;
+  border: 1px solid #444;
+  border-radius: 0.5rem;
+  color: white;
+  font-size: 1rem;
+}
+
+.form-group a {
+  font-size: 0.8rem;
+  color: #a0a0a0;
+  text-decoration: none;
+  display: block;
+  text-align: right;
+  margin-top: 0.25rem;
+}
+
+.form-group a:hover {
+  color: #d1d1d1;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 0.75rem;
+  background: linear-gradient(to right, #ab47bc, #5e35b1);
+  border: none;
+  border-radius: 0.5rem;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-button:hover {
+  background: linear-gradient(to right, #9c27b0, #512da8);
+}
+
+.message {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: #f87171;
+}
